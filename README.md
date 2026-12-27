@@ -4,6 +4,17 @@
 
 ---
 
+## Built for Enterprise Training & Compliance Teams
+
+Organizations spend weeks turning existing slide decks, SOPs, and internal software guides into interactive LMS courses. **Agentic Storyline Studio** helps L&D, compliance, and enablement teams move from raw source material to published training much faster — while keeping quality, accessibility, and data privacy intact.
+
+- **Common Use Cases:** Employee onboarding, regulatory & compliance training, cybersecurity awareness, banking & financial policy refreshers, and step-by-step enterprise software rollouts.
+- **LMS-Ready Publishing:** Exports reliable **SCORM 1.2** packages designed to work smoothly with standard corporate learning management systems.
+- **Built for Scale & Global Teams:** Comfortable with large **600+ slide** curricula, multi-language localization, and external stakeholder reviews before launch.
+- **Enterprise-Friendly Governance:** Permanent sensitive-data redaction on screenshots, accessibility audits, and printable compliance sign-off reports ready for procurement and audit teams.
+
+---
+
 ## Live Demo & Walkthrough
 
 > **Demo video coming soon.** A 60–90 second walkthrough and optional interactive sample course link will be added here.
