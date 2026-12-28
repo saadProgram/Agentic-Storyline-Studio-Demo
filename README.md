@@ -34,8 +34,9 @@ Organizations spend weeks turning existing slide decks, SOPs, and internal softw
 - Keep every edit strictly scoped to the selected element so nothing else on the slide shifts unexpectedly.
 
 ### Interactive Software Simulations & PII Protection
-- Build **Watch, Try, and Test** walkthroughs directly from application screenshots.
-- Automatically detect clickable targets to cut down on manual hotspot drawing.
+- Build **Watch (Show Me)**, **Try (Guided Practice)**, and **Test (Graded Check)** walkthroughs from bulk-uploaded screenshots with visual step thumbnails.
+- Place draggable, resizable **clickable hotspot** and **text input** targets, or use **automatic target detection** to draft labels, instructions, narration, and feedback in one step.
+- Support **correct-path and error-path branching**, configurable pass thresholds, attempt tracking, hint penalties, and accessible live feedback.
 - Apply **permanent blur or pixelate redaction** to sensitive details before publishing so raw data never ships.
 
 ### Branching Scenarios
