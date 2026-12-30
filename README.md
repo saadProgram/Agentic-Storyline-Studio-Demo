@@ -34,23 +34,25 @@ Organizations spend weeks turning existing slide decks, SOPs, and internal softw
 - Keep every edit strictly scoped to the selected element so nothing else on the slide shifts unexpectedly.
 
 ### Interactive Software Simulations & PII Protection
-- Build **Watch (Show Me)**, **Try (Guided Practice)**, and **Test (Graded Check)** walkthroughs from bulk-uploaded screenshots with visual step thumbnails.
+- Build **Watch (Show Me)**, **Try (Guided Practice)**, and **Test (Graded Check)** walkthroughs from bulk-uploaded screenshots (or imported step walkthroughs) with a scrollable thumbnail strip, **reorder**, **duplicate**, and **screenshot replacement** that preserves existing targets and redactions.
 - Place draggable, resizable **clickable hotspot** and **text input** targets, or use **automatic target detection** to draft labels, instructions, narration, and feedback in one step.
-- Support **correct-path and error-path branching**, configurable pass thresholds, attempt tracking, hint penalties, and accessible live feedback.
-- Apply **permanent blur or pixelate redaction** to sensitive details before publishing so raw data never ships.
+- Support **correct-path and error-path branching**, configurable pass thresholds, attempt tracking, hint penalties, graded **Test-mode results summaries with retry**, and accessible live feedback.
+- Run **local automatic sensitive-data scanning** directly on your computer — spotting payment cards, bank accounts/IBANs, secrets, emails, phone numbers, and national IDs with masked previews, sensitivity controls (**Balanced / Strict**), per-item dismissal, and 1-click **Accept & Bake**.
+- Apply **permanent blur or pixelate redaction** before publishing (and mask existing redactions automatically before AI analysis) so raw sensitive data never ships or leaves your device.
 
 ### Branching Scenarios
 - Design realistic decision trees in a visual **3-column scenario editor**.
 - Add coaching tips, scoring, distinct outcomes, and completion gating so learners finish only after reaching an outcome.
 
 ### Voice-Over & Synced Playback
-- Generate natural voice narration across a wide range of voices and languages.
-- Produce automatic **closed captions** and keep on-screen elements highlighted in sync with narration.
-- Preview voices directly in the editor and update narration voices across an entire slide in **1 click**.
+- Generate natural voice narration across a wide range of voices and languages — choose **built-in neural voices** out of the box or connect your organization's own **enterprise Azure AI Speech** account with built-in connection testing.
+- Produce automatic **closed captions** and keep on-screen elements highlighted in sync with narration — with **background preparation** so previews stay responsive.
+- Preview voices directly in the editor, update narration voices across an entire slide in **1 click**, and use live **pause, resume, skip-module, and cancel** controls during bulk audio runs.
 
 ### 9-Language Translation & RTL Support
 - Draft translations across **9 languages**: Urdu, Arabic, Hindi, Turkish, Spanish, French, German, and English variants.
 - Built-in **translation memory** avoids re-translating repeated text and keeps terminology consistent.
+- Control long translation runs live with **pause, resume, tone adjustments, and cancel** — preserving all completed progress automatically.
 - Full **right-to-left (RTL) typography and layout protection**, plus **XLIFF 1.2** import/export for external localization teams.
 
 ### QA, Accessibility & Exports
